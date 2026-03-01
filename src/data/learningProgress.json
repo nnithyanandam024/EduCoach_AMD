@@ -1,0 +1,27 @@
+{
+  "progressPercentage": 67,
+  "currentModule": "Neural Networks",
+  "weeklyGoal": 5,
+  "weeklyCompleted": 3,
+  "weakTopics": [
+    { "id": "1", "topic": "Backpropagation", "score": 42, "priority": "high" },
+    { "id": "2", "topic": "Gradient Descent", "score": 55, "priority": "high" },
+    { "id": "3", "topic": "Overfitting & Regularization", "score": 60, "priority": "medium" },
+    { "id": "4", "topic": "Convolutional Layers", "score": 65, "priority": "medium" }
+  ],
+  "completedTopics": [
+    { "id": "1", "topic": "Introduction to ML", "score": 92 },
+    { "id": "2", "topic": "Linear Regression", "score": 88 },
+    { "id": "3", "topic": "Logistic Regression", "score": 85 },
+    { "id": "4", "topic": "Decision Trees", "score": 90 },
+    { "id": "5", "topic": "Feature Engineering", "score": 78 },
+    { "id": "6", "topic": "Model Evaluation", "score": 83 }
+  ],
+  "recommendedNextLesson": {
+    "title": "Understanding Backpropagation",
+    "description": "Master the core algorithm that powers neural network learning",
+    "duration": "25 min",
+    "difficulty": "Intermediate",
+    "module": "Neural Networks"
+  }
+}

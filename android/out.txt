@@ -1,0 +1,19 @@
+:ReactNative:Running '[node, -e, try {console.log(require('@react-native-community/cli').bin);} catch (e) {console.log(require('react-native/cli').bin);}]' command failed.
+
+FAILURE: Build failed with an exception.
+
+* Where:
+Script 'D:\EduCoachAI\EduCoachAI_Stable\node_modules\@react-native-community\cli-platform-android\native_modules.gradle' line: 373
+
+* What went wrong:
+A problem occurred evaluating script.
+> Cannot run program "node" (in directory "D:\EduCoachAI\EduCoachAI_Stable\android"): CreateProcess error=2, The system cannot find the file specified
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+
+* Get more help at https://help.gradle.org
+
+BUILD FAILED in 890ms

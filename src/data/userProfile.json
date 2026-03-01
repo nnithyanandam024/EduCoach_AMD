@@ -1,0 +1,15 @@
+{
+  "name": "Priya Sharma",
+  "course": "Data Science & AI Fundamentals",
+  "preferredLanguage": "english",
+  "availableLanguages": [
+    { "code": "english", "label": "English", "nativeLabel": "English" },
+    { "code": "tamil", "label": "Tamil", "nativeLabel": "தமிழ்" },
+    { "code": "hindi", "label": "Hindi", "nativeLabel": "हिन्दी" },
+    { "code": "telugu", "label": "Telugu", "nativeLabel": "తెలుగు" }
+  ],
+  "avatar": "PS",
+  "enrolledDate": "2024-01-15",
+  "streak": 12,
+  "badges": ["Quick Learner", "Problem Solver", "Consistent"]
+}

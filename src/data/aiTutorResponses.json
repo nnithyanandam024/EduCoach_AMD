@@ -1,0 +1,48 @@
+{
+  "responses": [
+    {
+      "id": "1",
+      "question": "How does backpropagation work?",
+      "english": {
+        "hint1": "Think of backpropagation as a feedback mechanism. After your neural network makes a prediction, it needs to know how wrong it was — that's the 'loss'. Backpropagation travels backwards through the network to figure out how much each connection contributed to that error.",
+        "hint2": "Each weight in the network gets a 'blame score' called a gradient. Using the chain rule from calculus, we can calculate how changing each weight would reduce the total error. Weights that contributed more to the mistake get adjusted more.",
+        "finalExplanation": "Backpropagation is an algorithm that computes gradients of the loss function with respect to all network weights using the chain rule of calculus. It works in two passes: (1) Forward pass — input flows through layers, producing a prediction; (2) Backward pass — the error signal flows backward, computing partial derivatives at each layer. These gradients tell the optimizer (e.g., SGD or Adam) exactly how to nudge each weight to reduce the loss.",
+        "whyThisWorks": "Backpropagation works because neural networks are composed of differentiable operations. The chain rule allows us to decompose complex derivatives into a sequence of simpler ones. This makes it computationally feasible to train networks with millions of parameters. Without it, training deep networks would be practically impossible."
+      },
+      "tamil": {
+        "hint1": "பின்னோக்கி பரவல் என்பது ஒரு கருத்து பகிர்வு முறை. உங்கள் நரம்பியல் வலையமைப்பு ஒரு கணிப்பை செய்த பிறகு, அது எவ்வளவு தவறானது என்று தெரிந்துகொள்ள வேண்டும் — அதுதான் 'loss'. பின்னோக்கி பரவல் வலையமைப்பில் பின்னோக்கி பயணிக்கிறது.",
+        "hint2": "வலையமைப்பில் உள்ள ஒவ்வொரு எடையும் 'gradient' எனப்படும் ஒரு மதிப்பை பெறுகிறது. சங்கிலி விதியைப் பயன்படுத்தி, ஒவ்வொரு எடையையும் மாற்றுவது மொத்த பிழையை எவ்வாறு குறைக்கும் என்று கணக்கிடலாம்.",
+        "finalExplanation": "பின்னோக்கி பரவல் என்பது கால்குலஸின் சங்கிலி விதியைப் பயன்படுத்தி அனைத்து வலை எடைகளுக்கும் loss function இன் gradients கணக்கிடும் ஒரு வழிமுறை. இது இரண்டு நிலைகளில் செயல்படுகிறது: முன்னோக்கி நிலை மற்றும் பின்னோக்கி நிலை.",
+        "whyThisWorks": "நரம்பியல் வலையமைப்புகள் வகையிடக்கூடிய செயல்பாடுகளால் ஆனவை என்பதால் பின்னோக்கி பரவல் செயல்படுகிறது. சங்கிலி விதி சிக்கலான வழித்தொகைகளை எளிய வழித்தொகைகளாக பிரிக்க அனுமதிக்கிறது."
+      },
+      "hindi": {
+        "hint1": "बैकप्रॉपगेशन को एक फीडबैक तंत्र के रूप में सोचें। जब आपका न्यूरल नेटवर्क एक भविष्यवाणी करता है, तो उसे यह जानना होता है कि वह कितना गलत था — यही 'loss' है। बैकप्रॉपगेशन पीछे की ओर नेटवर्क में यात्रा करता है।",
+        "hint2": "नेटवर्क में हर वेट को 'gradient' नामक एक स्कोर मिलता है। कैलकुलस के चेन रूल का उपयोग करके, हम गणना कर सकते हैं कि प्रत्येक वेट को बदलने से कुल त्रुटि कैसे कम होगी।",
+        "finalExplanation": "बैकप्रॉपगेशन एक एल्गोरिदम है जो कैलकुलस के चेन रूल का उपयोग करके सभी नेटवर्क वेट के संबंध में loss function के gradients की गणना करता है। यह दो पासों में काम करता है: आगे का पास और पीछे का पास।",
+        "whyThisWorks": "बैकप्रॉपगेशन इसलिए काम करता है क्योंकि न्यूरल नेटवर्क अवकलनीय संक्रियाओं से बने होते हैं। चेन रूल जटिल derivatives को सरल ones में विभाजित करने की अनुमति देता है।"
+      }
+    },
+    {
+      "id": "2",
+      "question": "What is gradient descent?",
+      "english": {
+        "hint1": "Imagine you're on a hilly landscape wearing a blindfold. Your goal is to reach the lowest valley. Gradient descent works similarly — it looks at the slope of the loss 'landscape' and takes small steps downhill.",
+        "hint2": "The 'gradient' tells you which direction is uphill at your current position. By moving in the opposite direction (downhill), you gradually reduce the loss. The learning rate controls how big each step is — too large and you might overshoot, too small and it takes forever.",
+        "finalExplanation": "Gradient Descent is an optimization algorithm that minimizes the loss function by iteratively updating model parameters in the direction of the negative gradient. The update rule is: θ = θ - α∇L(θ), where α is the learning rate and ∇L is the gradient of the loss. Variants include Batch GD, Stochastic GD (SGD), and Mini-Batch GD, each with different tradeoffs between speed and stability.",
+        "whyThisWorks": "The loss landscape of a model (how loss changes with parameters) is a mathematical surface. Gradients point in the direction of steepest increase. By always moving opposite to the gradient, we follow the path of steepest descent toward a minimum. For convex problems, this guarantees finding the global minimum. For deep networks, we find good local minima."
+      },
+      "tamil": {
+        "hint1": "நீங்கள் கண்கட்டி கட்டிய நிலையில் மலைப்பகுதியில் இருப்பதாக கற்பனை செய்யுங்கள். உங்கள் இலக்கு மிகவும் குறைந்த பள்ளத்தாக்கை அடைவது. Gradient descent இதேபோல் செயல்படுகிறது.",
+        "hint2": "'Gradient' உங்கள் தற்போதைய நிலையில் மேல்நோக்கிய திசை எது என்று சொல்கிறது. எதிர் திசையில் நகர்வதன் மூலம், நீங்கள் படிப்படியாக loss ஐ குறைக்கிறீர்கள்.",
+        "finalExplanation": "Gradient Descent என்பது model parameters ஐ negative gradient திசையில் மீண்டும் மீண்டும் புதுப்பிப்பதன் மூலம் loss function ஐ குறைக்கும் ஒரு optimization algorithm.",
+        "whyThisWorks": "Gradients செங்கோண அதிகரிப்பு திசையை சுட்டுகின்றன. Gradient க்கு எதிரான திசையில் எப்போதும் நகர்வதன் மூலம், நாம் minimum ஐ நோக்கி செல்கிறோம்."
+      },
+      "hindi": {
+        "hint1": "कल्पना कीजिए कि आप पहाड़ी परिदृश्य पर आंखों पर पट्टी बांधे हुए हैं। आपका लक्ष्य सबसे निचली घाटी तक पहुंचना है। ग्रेडिएंट डिसेंट इसी तरह काम करता है।",
+        "hint2": "'Gradient' आपको बताता है कि आपकी वर्तमान स्थिति में ऊपर की दिशा कौन सी है। विपरीत दिशा में जाने से, आप धीरे-धीरे loss को कम करते हैं।",
+        "finalExplanation": "Gradient Descent एक optimization algorithm है जो model parameters को negative gradient की दिशा में बार-बार अपडेट करके loss function को minimize करता है।",
+        "whyThisWorks": "Gradients सबसे खड़ी वृद्धि की दिशा में इशारा करते हैं। हमेशा gradient के विपरीत दिशा में जाकर, हम minimum की ओर बढ़ते हैं।"
+      }
+    }
+  ]
+}
